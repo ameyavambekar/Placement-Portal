@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Placement portal: the local database and the emails it "sends"
+/api/data/
+/api/outbox/
